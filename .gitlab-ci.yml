@@ -1,5 +1,13 @@
+include:
+    - component: $CI_SERVER_FQDN/buzzcode/veracode-components/upload-scan@main
+      inputs:
+        stage: test
+        artifact: upload.tar.gz
+        appname: NodeGoat
+
 stages:
     - build
+    - package
     - test
 
 # for a simple node.js build, this step is (almost) meaningless
@@ -14,6 +22,12 @@ build_app:
     artifacts:
         paths:
             - node_modules/
+
+package_app:
+  stage: package
+  script:
+    - tar -zcvf upload.tar.gz app package.json package-lock.json
+    - ls -lF
 
 app_testing:
     stage: test
