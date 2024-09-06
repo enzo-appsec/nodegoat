@@ -19,6 +19,4 @@ app_testing:
     stage: test
     script:
         # just something to have a valid stage
-        - echo 'if this were an actual test we'd do something useful here'
-
-
+        - echo "if this were an actual test we'd do something useful here"
