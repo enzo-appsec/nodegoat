@@ -9,6 +9,8 @@ include:
         stage: test
         artifact: upload.tar.gz
         appname: NodeGoat
+        vid: $VERACODE_API_ID
+        vkey: $VERACODE_API_KEY
 
 # for a simple node.js build, this step is (almost) meaningless
 build_app:
