@@ -30,6 +30,9 @@ package_app:
   script:
     - tar -zcvf upload.tar.gz app package.json package-lock.json
     - ls -lF
+  artifacts:
+    paths:
+      - upload.tar.gz
 
 app_testing:
     stage: test
