@@ -13,7 +13,7 @@ stages:
 #         vkey: $VERACODE_API_KEY
 
 include:
-    - component: $CI_SERVER_FQDN/veracode-components/upload-scan@main
+    - component: $CI_SERVER_FQDN/veracode-components/upload-scan/upload-scan@main
       inputs:
         stage: test
         artifact: upload.tar.gz
