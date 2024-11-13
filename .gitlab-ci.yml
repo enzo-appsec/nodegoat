@@ -12,21 +12,21 @@ stages:
 #         vid: $VERACODE_API_ID
 #         vkey: $VERACODE_API_KEY
 
-include:
-    - component: $CI_SERVER_FQDN/veracode-components/upload-scan/upload-scan@main
-      inputs:
-        stage: test
-        artifact: upload.tar.gz
-        appname: NodeGoat
-        vid: $VERACODE_API_ID
-        vkey: $VERACODE_API_KEY
-
 # include:
-#     - component: $CI_SERVER_FQDN/veracode-components/flaws-to-issues@main
+#     - component: $CI_SERVER_FQDN/veracode-components/upload-scan/upload-scan@main
 #       inputs:
 #         stage: test
-#         results-file: 'foobar'
-#         token: 'abc123'
+#         artifact: upload.tar.gz
+#         appname: NodeGoat
+#         vid: $VERACODE_API_ID
+#         vkey: $VERACODE_API_KEY
+
+include:
+    - component: $CI_SERVER_FQDN/veracode-components/flaws-to-issues/flaws-to-issues@main
+      inputs:
+        stage: test
+        results-file: 'foobar'
+        token: 'abc123'
 
 
 # for a simple node.js build, this step is (almost) meaningless
