@@ -3,14 +3,22 @@ stages:
     - package
     - test
 
+# include:
+#     - component: $CI_SERVER_FQDN/buzzcode/veracode-components/upload-scan@main
+#       inputs:
+#         stage: test
+#         artifact: upload.tar.gz
+#         appname: NodeGoat
+#         vid: $VERACODE_API_ID
+#         vkey: $VERACODE_API_KEY
+
 include:
-    - component: $CI_SERVER_FQDN/buzzcode/veracode-components/upload-scan@main
+    - component: $CI_SERVER_FQDN/veracode-components/flaws-to-issues@main
       inputs:
         stage: test
-        artifact: upload.tar.gz
-        appname: NodeGoat
-        vid: $VERACODE_API_ID
-        vkey: $VERACODE_API_KEY
+        results-file: 'foobar'
+        token: 'abc123'
+
 
 # for a simple node.js build, this step is (almost) meaningless
 build_app:
