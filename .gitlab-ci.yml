@@ -25,8 +25,8 @@ include:
     - component: $CI_SERVER_FQDN/veracode-components/flaws-to-issues/flaws-to-issues@main
       inputs:
         stage: test
-        results-file: 'foobar'
-        token: 'abc123'
+        results-file: test/nodegoat-pipeline-results.json
+        token: $GITLAB_TOKEN
 
 
 # for a simple node.js build, this step is (almost) meaningless
