@@ -1,0 +1,372 @@
+{
+   "_links": {
+      "root": {
+         "href": "/",
+         "name": "",
+         "templated": false
+      },
+      "self": {
+         "href": "/scans/8eb158d6-f831-4f6e-a20c-1d400181f865/findings",
+         "name": "",
+         "templated": false
+      },
+      "help": {
+         "href": "https://docs.veracode.com/",
+         "name": "",
+         "templated": false
+      },
+      "create": {
+         "href": "",
+         "name": "",
+         "templated": false
+      },
+      "start": {
+         "href": "",
+         "name": "",
+         "templated": false
+      },
+      "details": {
+         "href": "",
+         "name": "",
+         "templated": false
+      },
+      "upload": {
+         "href": "",
+         "name": "",
+         "templated": false
+      },
+      "cancel": {
+         "href": "",
+         "name": "",
+         "templated": false
+      }
+   },
+   "scan_id": "8eb158d6-f831-4f6e-a20c-1d400181f865",
+   "scan_status": "SUCCESS",
+   "message": "Scan successful. Results size: 11538 bytes",
+   "modules": [
+      "JS files within veracode-auto-pack-app-js-no-pm.zip"
+   ],
+   "modules_count": 1,
+   "findings": [
+      {
+         "title": "eval",
+         "issue_id": 1001,
+         "gob": "B",
+         "severity": 5,
+         "issue_type_id": "taint",
+         "issue_type": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+         "cwe_id": "95",
+         "display_text": "\u003cspan\u003eThis call to eval() contains untrusted input or potentially untrusted data.  If this input could be modified by an attacker, arbitrary JS code could be executed. \u003c/span\u003e \u003cspan\u003eValidate all untrusted and untrusted input to ensure that it conforms to the expected format, using centralized data validation routines when possible.  In general, avoid executing code derived from untrusted input.\u003c/span\u003e \u003cspan\u003eReferences: \u003ca href=\"https://cwe.mitre.org/data/definitions/95.html\"\u003eCWE\u003c/a\u003e\u003c/span\u003e",
+         "files": {
+            "source_file": {
+               "file": "routes/contributions.js",
+               "upload_file": "routes/contributions.js",
+               "line": 24,
+               "function_name": "lambda_3",
+               "qualified_function_name": "lambda_3",
+               "function_prototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any",
+               "scope": "UNKNOWN"
+            }
+         },
+         "flaw_match": {
+            "procedure_hash": "848230940",
+            "prototype_hash": "1033326803",
+            "flaw_hash": "3341717358",
+            "flaw_hash_count": 3,
+            "flaw_hash_ordinal": 1,
+            "cause_hash": "3693385549",
+            "cause_hash_count": 1,
+            "cause_hash_ordinal": 1,
+            "cause_hash2": "4013394447",
+            "cause_hash2_ordinal": "1"
+         },
+         "stack_dumps": {
+            "stack_dump": [
+               {
+                  "Frame": [
+                     {
+                        "FrameId": "0",
+                        "FunctionName": "lambda_3",
+                        "SourceFile": "routes/contributions.js",
+                        "SourceLine": "23",
+                        "SourceFileId": "11",
+                        "StatementText": {},
+                        "QualifiedFunctionName": "lambda_3",
+                        "FunctionPrototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any"
+                     },
+                     {
+                        "FrameId": "1",
+                        "FunctionName": "lambda_3",
+                        "SourceFile": "routes/contributions.js",
+                        "SourceLine": "23",
+                        "SourceFileId": "11",
+                        "StatementText": {},
+                        "VarNames": "/**X-VC scoperef targetid=\"42116\" */req/**X-VC /scoperef */./**X-VC scoperef targetid=\"41560\" */body/**X-VC /scoperef */",
+                        "QualifiedFunctionName": "lambda_3",
+                        "FunctionPrototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any"
+                     },
+                     {
+                        "FrameId": "2",
+                        "FunctionName": "lambda_3",
+                        "SourceFile": "routes/contributions.js",
+                        "SourceLine": "19",
+                        "SourceFileId": "11",
+                        "StatementText": {},
+                        "VarNames": "/**X-VC defscope id=\"42116\" */var req : any/**X-VC /defscope */",
+                        "QualifiedFunctionName": "lambda_3",
+                        "FunctionPrototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any"
+                     }
+                  ]
+               }
+            ]
+         },
+         "flaw_details_link": "https://downloads.veracode.com/securityscan/cwe/v4/java/95.html"
+      },
+      {
+         "title": "eval",
+         "issue_id": 1002,
+         "gob": "B",
+         "severity": 5,
+         "issue_type_id": "taint",
+         "issue_type": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+         "cwe_id": "95",
+         "display_text": "\u003cspan\u003eThis call to eval() contains untrusted input or potentially untrusted data.  If this input could be modified by an attacker, arbitrary JS code could be executed. \u003c/span\u003e \u003cspan\u003eValidate all untrusted and untrusted input to ensure that it conforms to the expected format, using centralized data validation routines when possible.  In general, avoid executing code derived from untrusted input.\u003c/span\u003e \u003cspan\u003eReferences: \u003ca href=\"https://cwe.mitre.org/data/definitions/95.html\"\u003eCWE\u003c/a\u003e\u003c/span\u003e",
+         "files": {
+            "source_file": {
+               "file": "routes/contributions.js",
+               "upload_file": "routes/contributions.js",
+               "line": 25,
+               "function_name": "lambda_3",
+               "qualified_function_name": "lambda_3",
+               "function_prototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any",
+               "scope": "UNKNOWN"
+            }
+         },
+         "flaw_match": {
+            "procedure_hash": "848230940",
+            "prototype_hash": "1033326803",
+            "flaw_hash": "3341717358",
+            "flaw_hash_count": 3,
+            "flaw_hash_ordinal": 2,
+            "cause_hash": "3693385549",
+            "cause_hash_count": 1,
+            "cause_hash_ordinal": 1,
+            "cause_hash2": "4013394447",
+            "cause_hash2_ordinal": "1"
+         },
+         "stack_dumps": {
+            "stack_dump": [
+               {
+                  "Frame": [
+                     {
+                        "FrameId": "0",
+                        "FunctionName": "lambda_3",
+                        "SourceFile": "routes/contributions.js",
+                        "SourceLine": "24",
+                        "SourceFileId": "11",
+                        "StatementText": {},
+                        "QualifiedFunctionName": "lambda_3",
+                        "FunctionPrototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any"
+                     },
+                     {
+                        "FrameId": "1",
+                        "FunctionName": "lambda_3",
+                        "SourceFile": "routes/contributions.js",
+                        "SourceLine": "24",
+                        "SourceFileId": "11",
+                        "StatementText": {},
+                        "VarNames": "/**X-VC scoperef targetid=\"42116\" */req/**X-VC /scoperef */./**X-VC scoperef targetid=\"41560\" */body/**X-VC /scoperef */",
+                        "QualifiedFunctionName": "lambda_3",
+                        "FunctionPrototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any"
+                     },
+                     {
+                        "FrameId": "2",
+                        "FunctionName": "lambda_3",
+                        "SourceFile": "routes/contributions.js",
+                        "SourceLine": "19",
+                        "SourceFileId": "11",
+                        "StatementText": {},
+                        "VarNames": "/**X-VC defscope id=\"42116\" */var req : any/**X-VC /defscope */",
+                        "QualifiedFunctionName": "lambda_3",
+                        "FunctionPrototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any"
+                     }
+                  ]
+               }
+            ]
+         },
+         "flaw_details_link": "https://downloads.veracode.com/securityscan/cwe/v4/java/95.html"
+      },
+      {
+         "title": "eval",
+         "issue_id": 1003,
+         "gob": "B",
+         "severity": 5,
+         "issue_type_id": "taint",
+         "issue_type": "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
+         "cwe_id": "95",
+         "display_text": "\u003cspan\u003eThis call to eval() contains untrusted input or potentially untrusted data.  If this input could be modified by an attacker, arbitrary JS code could be executed. \u003c/span\u003e \u003cspan\u003eValidate all untrusted and untrusted input to ensure that it conforms to the expected format, using centralized data validation routines when possible.  In general, avoid executing code derived from untrusted input.\u003c/span\u003e \u003cspan\u003eReferences: \u003ca href=\"https://cwe.mitre.org/data/definitions/95.html\"\u003eCWE\u003c/a\u003e\u003c/span\u003e",
+         "files": {
+            "source_file": {
+               "file": "routes/contributions.js",
+               "upload_file": "routes/contributions.js",
+               "line": 26,
+               "function_name": "lambda_3",
+               "qualified_function_name": "lambda_3",
+               "function_prototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any",
+               "scope": "UNKNOWN"
+            }
+         },
+         "flaw_match": {
+            "procedure_hash": "848230940",
+            "prototype_hash": "1033326803",
+            "flaw_hash": "3341717358",
+            "flaw_hash_count": 3,
+            "flaw_hash_ordinal": 3,
+            "cause_hash": "3693385549",
+            "cause_hash_count": 1,
+            "cause_hash_ordinal": 1,
+            "cause_hash2": "4013394447",
+            "cause_hash2_ordinal": "1"
+         },
+         "stack_dumps": {
+            "stack_dump": [
+               {
+                  "Frame": [
+                     {
+                        "FrameId": "0",
+                        "FunctionName": "lambda_3",
+                        "SourceFile": "routes/contributions.js",
+                        "SourceLine": "25",
+                        "SourceFileId": "11",
+                        "StatementText": {},
+                        "QualifiedFunctionName": "lambda_3",
+                        "FunctionPrototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any"
+                     },
+                     {
+                        "FrameId": "1",
+                        "FunctionName": "lambda_3",
+                        "SourceFile": "routes/contributions.js",
+                        "SourceLine": "25",
+                        "SourceFileId": "11",
+                        "StatementText": {},
+                        "VarNames": "/**X-VC scoperef targetid=\"42116\" */req/**X-VC /scoperef */./**X-VC scoperef targetid=\"41560\" */body/**X-VC /scoperef */",
+                        "QualifiedFunctionName": "lambda_3",
+                        "FunctionPrototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any"
+                     },
+                     {
+                        "FrameId": "2",
+                        "FunctionName": "lambda_3",
+                        "SourceFile": "routes/contributions.js",
+                        "SourceLine": "19",
+                        "SourceFileId": "11",
+                        "StatementText": {},
+                        "VarNames": "/**X-VC defscope id=\"42116\" */var req : any/**X-VC /defscope */",
+                        "QualifiedFunctionName": "lambda_3",
+                        "FunctionPrototype": "lambda_3(: any,  : any,  : any,  : any, ...) : any"
+                     }
+                  ]
+               }
+            ]
+         },
+         "flaw_details_link": "https://downloads.veracode.com/securityscan/cwe/v4/java/95.html"
+      },
+      {
+         "title": "console.log",
+         "issue_id": 1000,
+         "gob": "B",
+         "severity": 3,
+         "issue_type_id": "taint",
+         "issue_type": "Improper Output Neutralization for Logs",
+         "cwe_id": "117",
+         "display_text": "\u003cspan\u003eThis call to console.log() could result in a log forging attack.  Writing untrusted data into a log file allows an attacker to forge log entries or inject malicious content into log files.  Corrupted log files can be used to cover an attacker's tracks or as a delivery mechanism for an attack on a log viewing or processing utility.  For example, if a web administrator uses a browser-based utility to review logs, a cross-site scripting attack might be possible. \u003c/span\u003e \u003cspan\u003eAvoid directly embedding user input in log files when possible.  Sanitize untrusted data used to construct log entries by using a safe logging mechanism such as the OWASP ESAPI Logger, which will automatically remove unexpected carriage returns and line feeds and can be configured to use HTML entity encoding for non-alphanumeric data.  Alternatively, some of the XSS escaping functions from the OWASP Java Encoder project will also sanitize CRLF sequences.  Only create a custom blocklist when absolutely necessary.  Always validate untrusted input to ensure that it conforms to the expected format, using centralized data validation routines when possible.\u003c/span\u003e \u003cspan\u003eReferences: \u003ca href=\"https://cwe.mitre.org/data/definitions/117.html\"\u003eCWE\u003c/a\u003e \u003ca href=\"https://owasp.org/www-community/attacks/Log_Injection\"\u003eOWASP\u003c/a\u003e \u003ca href=\"https://docs.veracode.com/r/review_cleansers?tocId=nYnZqAenFFZmB75MQrZwuA\"\u003eSupported Cleansers\u003c/a\u003e\u003c/span\u003e",
+         "files": {
+            "source_file": {
+               "file": "routes/session.js",
+               "upload_file": "routes/session.js",
+               "line": 64,
+               "function_name": "lambda_8",
+               "qualified_function_name": "lambda_8",
+               "function_prototype": "lambda_8(: any,  : any,  : any, ...) : any",
+               "scope": "UNKNOWN"
+            }
+         },
+         "flaw_match": {
+            "procedure_hash": "3441104395",
+            "prototype_hash": "1111145050",
+            "flaw_hash": "2066068431",
+            "flaw_hash_count": 1,
+            "flaw_hash_ordinal": 1,
+            "cause_hash": "3493248439",
+            "cause_hash_count": 1,
+            "cause_hash_ordinal": 1,
+            "cause_hash2": "1522093433",
+            "cause_hash2_ordinal": "4"
+         },
+         "stack_dumps": {
+            "stack_dump": [
+               {
+                  "Frame": [
+                     {
+                        "FrameId": "0",
+                        "FunctionName": "lambda_8",
+                        "SourceFile": "routes/session.js",
+                        "SourceLine": "63",
+                        "SourceFileId": "16",
+                        "StatementText": {},
+                        "QualifiedFunctionName": "lambda_8",
+                        "FunctionPrototype": "lambda_8(: any,  : any,  : any, ...) : any"
+                     },
+                     {
+                        "FrameId": "1",
+                        "FunctionName": "lambda_8",
+                        "SourceFile": "routes/session.js",
+                        "SourceLine": "63",
+                        "SourceFileId": "16",
+                        "StatementText": {},
+                        "VarNames": "/**X-VC scoperef targetid=\"48022\" */userName/**X-VC /scoperef */",
+                        "QualifiedFunctionName": "lambda_8",
+                        "FunctionPrototype": "lambda_8(: any,  : any,  : any, ...) : any"
+                     },
+                     {
+                        "FrameId": "2",
+                        "FunctionName": "lambda_7",
+                        "SourceFile": "routes/session.js",
+                        "SourceLine": "57",
+                        "SourceFileId": "16",
+                        "StatementText": {},
+                        "VarNames": "/**X-VC scoperef targetid=\"47531\" */userName/**X-VC /scoperef */",
+                        "QualifiedFunctionName": "lambda_7",
+                        "FunctionPrototype": "lambda_7(: any,  : any,  : any,  : any, ...) : any"
+                     },
+                     {
+                        "FrameId": "3",
+                        "FunctionName": "lambda_7",
+                        "SourceFile": "routes/session.js",
+                        "SourceLine": "54",
+                        "SourceFileId": "16",
+                        "StatementText": {},
+                        "VarNames": "/**X-VC scoperef targetid=\"47526\" */req/**X-VC /scoperef */./**X-VC scoperef targetid=\"41560\" */body/**X-VC /scoperef */",
+                        "QualifiedFunctionName": "lambda_7",
+                        "FunctionPrototype": "lambda_7(: any,  : any,  : any,  : any, ...) : any"
+                     },
+                     {
+                        "FrameId": "4",
+                        "FunctionName": "lambda_7",
+                        "SourceFile": "routes/session.js",
+                        "SourceLine": "53",
+                        "SourceFileId": "16",
+                        "StatementText": {},
+                        "VarNames": "/**X-VC defscope id=\"47526\" */var req : any/**X-VC /defscope */",
+                        "QualifiedFunctionName": "lambda_7",
+                        "FunctionPrototype": "lambda_7(: any,  : any,  : any,  : any, ...) : any"
+                     }
+                  ]
+               }
+            ]
+         },
+         "flaw_details_link": "https://downloads.veracode.com/securityscan/cwe/v4/java/117.html"
+      }
+   ],
+   "selected_modules": []
+}
